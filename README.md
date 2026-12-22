@@ -1,7 +1,7 @@
 # dsh-kit
 
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek_Harness-dsh--plugin-4f46e5)](https://github.com/deepseek-ai/deepseek-harness)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows_%7C_macOS_%7C_Linux-lightgrey)](#装到你的机器上)
 
 这是我的 DeepSeek Harness 插件套装，也是我日常在用的一套。
@@ -226,3 +226,7 @@ git push
 The whole profile, `node_modules` (one exception: `plugins/dsh-connect-workbuddy/node_modules/@deepseek-ai/schemastery`, which is not present at the profile root and would otherwise have to be installed separately), lockfiles, WorkBuddy accounts, absolute machine paths, and Harness sources stay out of this repo.
 
 The Harness I run is my fork, [Aceared0829/deepseek-harness](https://github.com/Aceared0829/deepseek-harness). Engine changes go there; this repo is only about plugins.
+
+## License
+
+[MITNC-1.0](LICENSE) applies to the project-owned work in this repository outside `plugins/dsh-connect-workbuddy/` and `plugins/harness-eval/`. WorkBuddy and its bundled dependencies use their own license and notices. Harness Eval retains its package license and vendored notices. All other third-party material remains subject to its original terms. Earlier versions remain available under the terms under which they were received.
